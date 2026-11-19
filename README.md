@@ -8,6 +8,7 @@ Recompiled clients can play multiplayer with retail clients, though this was not
 ## How this was done
 Opus 5 was given retail Kingpin binaries, [original Quake 2 source code](https://github.com/id-software/quake-2), some preliminarily reverse engineered .idb files and structs/code pieces.
 Then, it was given a task to reverse engineer the game and port the changes from the original game into Q2 source code.
+Note that recompiling Kingpin to match the retail binary as close as possible was not the goal here.
 
 ### The changes
 The patched branch has the following changes:
