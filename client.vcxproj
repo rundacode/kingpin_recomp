@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="14.0">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <SccProjectName />
+    <SccLocalPath />
+    <ProjectGuid>{16FCDEFE-EC9B-42AB-8818-5BAEEA2BC792}</ProjectGuid>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <RootNamespace>client</RootNamespace>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.Cpp.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.Cpp.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(MSBuildThisFileDirectory)output\$(Configuration)\</OutDir>
+    <IntDir>$(MSBuildThisFileDirectory)output\obj\$(ProjectName)\$(Configuration)\</IntDir>
+    <TargetName>kingpin</TargetName>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(MSBuildThisFileDirectory)output\$(Configuration)\</OutDir>
+    <IntDir>$(MSBuildThisFileDirectory)output\obj\$(ProjectName)\$(Configuration)\</IntDir>
+    <TargetName>kingpin</TargetName>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <Optimization>Disabled</Optimization>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <BrowseInformation>true</BrowseInformation>
+    </ClCompile>
+    <Midl>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <TargetEnvironment>Win32</TargetEnvironment>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0409</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ResourceCompile>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </Bscmake>
+    <Link>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <IgnoreAllDefaultLibraries>false</IgnoreAllDefaultLibraries>
+      <AdditionalDependencies>winmm.lib;wsock32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <DataExecutionPrevention>false</DataExecutionPrevention>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <Optimization>MaxSpeed</Optimization>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <WarningLevel>Level4</WarningLevel>
+      <DebugInformationFormat>OldStyle</DebugInformationFormat>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Midl>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <TargetEnvironment>Win32</TargetEnvironment>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0409</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ResourceCompile>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </Bscmake>
+    <Link>
+      <GenerateMapFile>true</GenerateMapFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <IgnoreAllDefaultLibraries>false</IgnoreAllDefaultLibraries>
+      <AdditionalDependencies>winmm.lib;wsock32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="client\cl_cin.c">
+    </ClCompile>
+    <ClCompile Include="client\kp_stubs.c" />
+    <ClCompile Include="client\kp_sparks.c" />
+    <ClCompile Include="client\kp_clientinfo.c" />
+    <ClCompile Include="client\kp_hud.c" />
+    <ClCompile Include="client\kp_hud_helpers.c" />
+    <ClCompile Include="client\cl_ents.c">
+    </ClCompile>
+    <ClCompile Include="client\cl_fx.c">
+    </ClCompile>
+    <ClCompile Include="client\cl_input.c">
+    </ClCompile>
+    <ClCompile Include="client\cl_inv.c">
+    </ClCompile>
+    <ClCompile Include="client\cl_main.c">
+    </ClCompile>
+    <ClCompile Include="client\cl_newfx.c">
+    </ClCompile>
+    <ClCompile Include="client\cl_parse.c">
+    </ClCompile>
+    <ClCompile Include="client\cl_pred.c">
+    </ClCompile>
+    <ClCompile Include="client\cl_scrn.c">
+    </ClCompile>
+    <ClCompile Include="client\cl_tent.c">
+    </ClCompile>
+    <ClCompile Include="client\cl_view.c">
+    </ClCompile>
+    <ClCompile Include="client\console.c">
+    </ClCompile>
+    <ClCompile Include="client\keys.c">
+    </ClCompile>
+    <ClCompile Include="client\menu.c">
+    </ClCompile>
+    <ClCompile Include="client\qmenu.c">
+    </ClCompile>
+    <ClCompile Include="client\snd_dma.c">
+    </ClCompile>
+    <ClCompile Include="client\snd_mem.c">
+    </ClCompile>
+    <ClCompile Include="client\snd_mix.c">
+    </ClCompile>
+    <ClCompile Include="client\x86.c">
+    </ClCompile>
+    <ClCompile Include="game\m_flash.c">
+    </ClCompile>
+    <ClCompile Include="game\q_shared.c">
+    </ClCompile>
+    <ClCompile Include="qcommon\cmd.c">
+    </ClCompile>
+    <ClCompile Include="qcommon\cmodel.c">
+    </ClCompile>
+    <ClCompile Include="qcommon\common.c">
+    </ClCompile>
+    <ClCompile Include="qcommon\crc.c">
+    </ClCompile>
+    <ClCompile Include="qcommon\cvar.c">
+    </ClCompile>
+    <ClCompile Include="qcommon\files.c">
+    </ClCompile>
+    <ClCompile Include="qcommon\md4.c">
+    </ClCompile>
+    <ClCompile Include="qcommon\net_chan.c">
+    </ClCompile>
+    <ClCompile Include="qcommon\pmove.c">
+    </ClCompile>
+    <ClCompile Include="server\sv_ccmds.c">
+    </ClCompile>
+    <ClCompile Include="server\sv_ents.c">
+    </ClCompile>
+    <ClCompile Include="server\sv_game.c">
+    </ClCompile>
+    <ClCompile Include="server\sv_init.c">
+    </ClCompile>
+    <ClCompile Include="server\sv_main.c">
+    </ClCompile>
+    <ClCompile Include="server\sv_gamespy.c" />
+    <ClCompile Include="server\sv_send.c">
+    </ClCompile>
+    <ClCompile Include="server\sv_user.c">
+    </ClCompile>
+    <ClCompile Include="server\sv_world.c">
+    </ClCompile>
+    <ClCompile Include="win32\cd_win.c">
+    </ClCompile>
+    <ClCompile Include="win32\conproc.c">
+    </ClCompile>
+    <ClCompile Include="win32\in_win.c">
+    </ClCompile>
+    <ClCompile Include="win32\net_wins.c">
+    </ClCompile>
+    <ClCompile Include="win32\q_shwin.c">
+    </ClCompile>
+    <ClCompile Include="win32\snd_win.c">
+    </ClCompile>
+    <ClCompile Include="win32\sys_win.c">
+    </ClCompile>
+    <ClCompile Include="win32\vid_dll.c">
+    </ClCompile>
+    <ClCompile Include="win32\vid_menu.c">
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="client\anorms.h" />
+    <ClInclude Include="client\cdaudio.h" />
+    <ClInclude Include="client\client.h" />
+    <ClInclude Include="client\console.h" />
+    <ClInclude Include="client\input.h" />
+    <ClInclude Include="client\keys.h" />
+    <ClInclude Include="client\qmenu.h" />
+    <ClInclude Include="client\ref.h" />
+    <ClInclude Include="client\screen.h" />
+    <ClInclude Include="client\snd_loc.h" />
+    <ClInclude Include="client\sound.h" />
+    <ClInclude Include="client\vid.h" />
+    <ClInclude Include="game\game.h" />
+    <ClInclude Include="game\q_shared.h" />
+    <ClInclude Include="qcommon\qcommon.h" />
+    <ClInclude Include="qcommon\qfiles.h" />
+    <ClInclude Include="server\server.h" />
+    <ClInclude Include="win32\conproc.h" />
+    <ClInclude Include="win32\winquake.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="win32\q2.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="win32\q2.rc">
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">win32;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">win32;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</ExcludedFromBuild>
+      <!-- KP-PORT: was true, which silently excluded win32\q2.rc (the .exe icon + window resources) from every actual build this project produces -->
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</ExcludedFromBuild>
+      <!-- KP-PORT: was true, which silently excluded win32\q2.rc (the .exe icon + window resources) from every actual build this project produces -->
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="ref_gl\ref_gl.vcxproj">
+      <Project>{75f130bc-7edb-45a0-a101-4b2905081e10}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
